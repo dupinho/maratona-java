@@ -4,7 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e796b2d-fe3e-4258-85fa-43f032f021ba" name="Changes" comment="" />
+    <list default="true" id="5e796b2d-fe3e-4258-85fa-43f032f021ba" name="Changes" comment="Teste Commit pelo intellij">
+      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula01OlaDevDojo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula02TiposPrimitivos.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula03TiposPrimitivosExercicio.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula04Operadores.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula05EstruturasCondicionas01.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula05EstruturasCondicionas02.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/maratona-java.iml" beforeDir="false" afterPath="$PROJECT_DIR$/maratona-java.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/OlaDevDojo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/maratona-java/OlaDevDojo.class" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,67 +32,79 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "dupinho"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/dupinho/maratona-java.git",
+    "accountId": "ceb88b1f-13a2-4c52-899b-dc999d6014c3"
+  }
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000000056" />
-      <entry key="MS500" value="1.0014288436583267" />
-      <entry key="S2" value="1.2571120363165713" />
-      <entry key="S5" value="1.9869529475336125" />
-      <entry key="S10" value="3.0278117138967287" />
-      <entry key="S30" value="4.991946859394183" />
-      <entry key="S60" value="5.866703230794599" />
-      <entry key="M2" value="6.396317199485461" />
-      <entry key="M5" value="6.74895257296078" />
-      <entry key="M10" value="6.872819571695567" />
-      <entry key="M15" value="6.914840226536286" />
-      <entry key="M30" value="6.957232522788673" />
-      <entry key="H1" value="6.978569141202813" />
-      <entry key="H2" value="6.989272762613305" />
-      <entry key="H4" value="6.994633425809648" />
-      <entry key="D1" value="6.999105160185167" />
-      <entry key="W1" value="6.999872155676862" />
+      <entry key="MS100" value="1.000000116297552" />
+      <entry key="MS500" value="1.0538395814052497" />
+      <entry key="S2" value="1.7865889497262297" />
+      <entry key="S5" value="2.3932914270910577" />
+      <entry key="S10" value="3.1764069032432976" />
+      <entry key="S30" value="13.859510404319831" />
+      <entry key="S60" value="29.46790021029529" />
+      <entry key="M2" value="45.86733517081918" />
+      <entry key="M5" value="63.1667162154463" />
+      <entry key="M10" value="73.90204070395336" />
+      <entry key="M15" value="81.71359612224062" />
+      <entry key="M30" value="102.90021683357838" />
+      <entry key="H1" value="133.86815639798155" />
+      <entry key="H2" value="165.11676795368325" />
+      <entry key="H4" value="188.52175824128443" />
+      <entry key="D1" value="214.06252418715232" />
+      <entry key="W1" value="219.13280609635956" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.7647016377739564E-40" />
-      <entry key="MS500" value="1.225546104777551E-8" />
-      <entry key="S2" value="0.01052161517335131" />
-      <entry key="S5" value="0.1617457825294343" />
-      <entry key="S10" value="0.40217630776741975" />
-      <entry key="S30" value="0.7381401479856442" />
-      <entry key="S60" value="0.859150829590267" />
-      <entry key="M2" value="0.9269038944735679" />
-      <entry key="M5" value="0.9700941435392778" />
-      <entry key="M10" value="0.9849335731607883" />
-      <entry key="M15" value="0.9899303231373217" />
-      <entry key="M30" value="0.9949524225496018" />
-      <entry key="H1" value="0.9974730184569415" />
-      <entry key="H2" value="0.9987357100138864" />
-      <entry key="H4" value="0.9993676550768922" />
-      <entry key="D1" value="0.9998945814006841" />
-      <entry key="W1" value="0.9999849395196604" />
+      <entry key="MS100" value="4.2724548130263945E-13" />
+      <entry key="MS500" value="0.003358423774386744" />
+      <entry key="S2" value="0.24073207958952725" />
+      <entry key="S5" value="0.5669548954144162" />
+      <entry key="S10" value="0.7870717172853654" />
+      <entry key="S30" value="1.2404797503782328" />
+      <entry key="S60" value="1.6023134100563887" />
+      <entry key="M2" value="2.1010230237964964" />
+      <entry key="M5" value="2.9284476469580416" />
+      <entry key="M10" value="3.9860460190266203" />
+      <entry key="M15" value="5.317767147202341" />
+      <entry key="M30" value="9.863459589558833" />
+      <entry key="H1" value="16.813290204696397" />
+      <entry key="H2" value="23.625469995829153" />
+      <entry key="H4" value="28.562772334023542" />
+      <entry key="D1" value="33.802325871685014" />
+      <entry key="W1" value="34.82553021358108" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8950250709279725" />
-      <entry key="MS500" value="0.9780816600801454" />
-      <entry key="S2" value="1.0806064553849428" />
-      <entry key="S5" value="1.7625728792091482" />
-      <entry key="S10" value="3.0502012095122675" />
-      <entry key="S30" value="5.516131044228691" />
-      <entry key="S60" value="6.602292244987878" />
-      <entry key="M2" value="7.256672765628564" />
-      <entry key="M5" value="7.691191992430249" />
-      <entry key="M10" value="7.84361173346136" />
-      <entry key="M15" value="7.895294750965374" />
-      <entry key="M30" value="7.94742279221469" />
-      <entry key="H1" value="7.973654989794373" />
-      <entry key="H2" value="7.986813360618682" />
-      <entry key="H4" value="7.993403142643508" />
-      <entry key="D1" value="7.998900032083363" />
-      <entry key="W1" value="7.99984284968025" />
+      <entry key="MS100" value="9.765631510774955E-4" />
+      <entry key="MS500" value="0.27503307335408816" />
+      <entry key="S2" value="1.4867257056861622" />
+      <entry key="S5" value="2.5925110986187674" />
+      <entry key="S10" value="3.693728828618131" />
+      <entry key="S30" value="14.890376069980212" />
+      <entry key="S60" value="30.915081032911708" />
+      <entry key="M2" value="47.86394658677789" />
+      <entry key="M5" value="66.03819495571474" />
+      <entry key="M10" value="77.852032474617" />
+      <entry key="M15" value="87.00192471858391" />
+      <entry key="M30" value="112.739889091689" />
+      <entry key="H1" value="150.66239729118877" />
+      <entry key="H2" value="188.72907910462405" />
+      <entry key="H4" value="217.0765984752545" />
+      <entry key="D1" value="247.86328373109063" />
+      <entry key="W1" value="253.95810565017828" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -88,12 +112,16 @@
   "fromUser": false
 }]]></component>
   <component name="ProjectId" id="3MkXq8gqJzSCRpljVYbGXCK3jls" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Aula05EstruturasCondicionas02.executor": "Run",
     "Application.OlaDevDojo.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
@@ -112,11 +140,13 @@
     "onboarding.tips.debug.path": "C:/Users/eluis/Downloads/maratona-java/src/Main.java",
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0"
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.editor"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\eluis\Downloads\maratona-java" />
       <recent name="C:\Users\eluis\Downloads\maratona-java\.idea" />
     </key>
   </component>
@@ -140,5 +170,20 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Teste Commit pelo intellij" />
+    <option name="LAST_COMMIT_MESSAGE" value="Teste Commit pelo intellij" />
   </component>
 </project>
