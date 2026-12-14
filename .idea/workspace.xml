@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e796b2d-fe3e-4258-85fa-43f032f021ba" name="Changes" comment="Até o video 21">
-      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula06EstruturasdeRepeticao02.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula06EstruturasdeRepeticao03.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula06EstruturasdeRepeticao04.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula07Arrays01.java" afterDir="false" />
+    <list default="true" id="5e796b2d-fe3e-4258-85fa-43f032f021ba" name="Changes" comment="Até o video 33">
+      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula07Arrays03.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula08ArraysMultidimensionais01.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula07Arrays02.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula07Arrays02.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,6 +23,12 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--tags" />
+        <option name="title" value="All" />
+      </GitPushTagMode>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -45,60 +50,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.000000000457925" />
-      <entry key="S60" value="1.0000633563831016" />
-      <entry key="M2" value="1.0255009125002061" />
-      <entry key="M5" value="2.3521428963769435" />
-      <entry key="M10" value="8.611123840846824" />
-      <entry key="M15" value="16.85635962238665" />
-      <entry key="M30" value="43.74061156771612" />
-      <entry key="H1" value="97.03143227531393" />
-      <entry key="H2" value="175.3536882492505" />
-      <entry key="H4" value="253.10571956679303" />
-      <entry key="D1" value="358.3476763252976" />
-      <entry key="W1" value="381.88472351567697" />
+      <entry key="MS500" value="1.0000000002270812" />
+      <entry key="S2" value="1.0050372122432938" />
+      <entry key="S5" value="1.2091715801565155" />
+      <entry key="S10" value="1.7797006055124944" />
+      <entry key="S30" value="3.240970979569212" />
+      <entry key="S60" value="4.774288428019656" />
+      <entry key="M2" value="6.9888257872976105" />
+      <entry key="M5" value="11.314240698538681" />
+      <entry key="M10" value="16.26582060077537" />
+      <entry key="M15" value="19.825394399899565" />
+      <entry key="M30" value="26.29147134726489" />
+      <entry key="H1" value="32.62650264259254" />
+      <entry key="H2" value="50.74831093648996" />
+      <entry key="H4" value="112.82191787299872" />
+      <entry key="D1" value="339.65252927552655" />
+      <entry key="W1" value="422.1573883853077" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.3237805115581243E-154" />
-      <entry key="S5" value="2.8960798918108597E-62" />
-      <entry key="S10" value="1.9697765462993585E-31" />
-      <entry key="S30" value="8.598392876076615E-11" />
-      <entry key="S60" value="1.301135169533195E-5" />
-      <entry key="M2" value="0.005497438378084119" />
-      <entry key="M5" value="0.35717178868453436" />
-      <entry key="M10" value="2.419179925087663" />
-      <entry key="M15" value="5.441175113372982" />
-      <entry key="M30" value="14.842343256679898" />
-      <entry key="H1" value="29.316642295462973" />
-      <entry key="H2" value="46.82096356815921" />
-      <entry key="H4" value="62.82223179766821" />
-      <entry key="D1" value="83.62793134023165" />
-      <entry key="W1" value="88.2024278971095" />
+      <entry key="MS100" value="1.611274585707988E-25" />
+      <entry key="MS500" value="1.100104424668545E-5" />
+      <entry key="S2" value="0.05772476873529985" />
+      <entry key="S5" value="0.34743497051402406" />
+      <entry key="S10" value="0.7328867092071706" />
+      <entry key="S30" value="1.378416300481228" />
+      <entry key="S60" value="1.6638673114417304" />
+      <entry key="M2" value="1.9718603081738786" />
+      <entry key="M5" value="2.8375335871053817" />
+      <entry key="M10" value="4.122044163535075" />
+      <entry key="M15" value="5.078898148429144" />
+      <entry key="M30" value="6.729036515319261" />
+      <entry key="H1" value="8.245015917712719" />
+      <entry key="H2" value="12.734195292238807" />
+      <entry key="H4" value="27.443147039142502" />
+      <entry key="D1" value="78.43899964252844" />
+      <entry key="W1" value="96.54098121573317" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.045752677998300795" />
-      <entry key="MS500" value="0.5396141182522136" />
-      <entry key="S2" value="0.8570789442280999" />
-      <entry key="S5" value="0.9401742025091261" />
-      <entry key="S10" value="0.9696258054059442" />
-      <entry key="S30" value="0.9897709931743343" />
-      <entry key="S60" value="0.9949480451395241" />
-      <entry key="M2" value="1.0282814906567113" />
-      <entry key="M5" value="2.7038704107631717" />
-      <entry key="M10" value="11.015104332640957" />
-      <entry key="M15" value="22.276088944078573" />
-      <entry key="M30" value="58.55538739475923" />
-      <entry key="H1" value="126.32072687903553" />
-      <entry key="H2" value="222.15220037269918" />
-      <entry key="H4" value="315.91255000327607" />
-      <entry key="D1" value="441.97211280486584" />
-      <entry key="W1" value="470.0866226335153" />
+      <entry key="MS100" value="3.514931719997166E-7" />
+      <entry key="MS500" value="0.051190211225804964" />
+      <entry key="S2" value="0.505977763108583" />
+      <entry key="S5" value="1.2008686695821933" />
+      <entry key="S10" value="2.263564606333402" />
+      <entry key="S30" value="4.487707237688797" />
+      <entry key="S60" value="6.3450521320306885" />
+      <entry key="M2" value="8.895217282683388" />
+      <entry key="M5" value="14.1114978659068" />
+      <entry key="M10" value="20.359484032872324" />
+      <entry key="M15" value="24.88144804134444" />
+      <entry key="M30" value="33.005568464225824" />
+      <entry key="H1" value="40.8623383893181" />
+      <entry key="H2" value="63.475601514529195" />
+      <entry key="H4" value="140.25788914067033" />
+      <entry key="D1" value="418.08815368512853" />
+      <entry key="W1" value="518.6977759379292" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -121,6 +126,7 @@
     "Application.Aula06EstruturasdeRepeticao02.executor": "Run",
     "Application.Aula06EstruturasdeRepeticao03.executor": "Run",
     "Application.Aula06EstruturasdeRepeticao04.executor": "Run",
+    "Application.Aula07Arrays02.executor": "Run",
     "Application.OlaDevDojo.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
@@ -149,7 +155,7 @@
       <recent name="C:\Users\eluis\Downloads\maratona-java\.idea" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Aula06EstruturasdeRepeticao04">
+  <component name="RunManager" selected="Application.Aula07Arrays02">
     <configuration name="Aula06EstruturasdeRepeticao03" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="academy.devdojo.maratonajava.introducao.Aula06EstruturasdeRepeticao03" />
       <module name="maratona-java" />
@@ -176,8 +182,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Aula07Arrays02" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="academy.devdojo.maratonajava.introducao.Aula07Arrays02" />
+      <module name="maratona-java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="academy.devdojo.maratonajava.introducao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Aula07Arrays02" />
         <item itemvalue="Application.Aula06EstruturasdeRepeticao04" />
         <item itemvalue="Application.Aula06EstruturasdeRepeticao03" />
       </list>
@@ -218,6 +238,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Teste Commit pelo intellij" />
     <MESSAGE value="Até o video 21" />
-    <option name="LAST_COMMIT_MESSAGE" value="Até o video 21" />
+    <MESSAGE value="Até o video 32" />
+    <MESSAGE value="Até o video 33" />
+    <option name="LAST_COMMIT_MESSAGE" value="Até o video 33" />
   </component>
 </project>
