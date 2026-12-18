@@ -16,5 +16,13 @@ public class Aula08ArraysMultidimensionais01{
                 System.out.println(dias[i][j]);
             }
         }
+
+        System.out.println("-----------------------------");
+
+        for(int[] arrayBase : dias){
+            for(int num : arrayBase){
+                System.out.println(num);
+            }
+        }
     }
 }
