@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e796b2d-fe3e-4258-85fa-43f032f021ba" name="Changes" comment="Até o video 36">
-      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula08ArraysMultidimensionais02.java" afterDir="false" />
+    <list default="true" id="5e796b2d-fe3e-4258-85fa-43f032f021ba" name="Changes" comment="Até o video 37">
+      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/javacore/introducaoclasses/dominio/Estudante.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/javacore/introducaoclasses/test/EstudanteTest01.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula08ArraysMultidimensionais01.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula08ArraysMultidimensionais01.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula08ArraysMultidimensionais02.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/academy/devdojo/maratonajava/introducao/Aula08ArraysMultidimensionais02.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,61 +49,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.6361630486072247" />
-      <entry key="MS500" value="2.231261576076678" />
-      <entry key="S2" value="2.815185453130206" />
-      <entry key="S5" value="3.2584548341862227" />
-      <entry key="S10" value="3.5530485610242653" />
-      <entry key="S30" value="4.174133019365101" />
-      <entry key="S60" value="6.32673339529097" />
-      <entry key="M2" value="11.07913445559916" />
-      <entry key="M5" value="19.600294585421253" />
-      <entry key="M10" value="25.488967813313643" />
-      <entry key="M15" value="28.142974467362254" />
-      <entry key="M30" value="31.276090273166428" />
-      <entry key="H1" value="33.05616180201091" />
-      <entry key="H2" value="34.00653070766749" />
-      <entry key="H4" value="34.5839890990682" />
-      <entry key="D1" value="137.77239185121923" />
-      <entry key="W1" value="391.6070863981576" />
+      <entry key="MS100" value="3.4952361178277864E-231" />
+      <entry key="MS500" value="8.103922962768025E-47" />
+      <entry key="S2" value="3.0027245315527125E-12" />
+      <entry key="S5" value="2.616658985163837E-5" />
+      <entry key="S10" value="0.006632837210924006" />
+      <entry key="S30" value="0.4499652050567854" />
+      <entry key="S60" value="1.75327256795846" />
+      <entry key="M2" value="4.4954095527538955" />
+      <entry key="M5" value="10.439675980582804" />
+      <entry key="M10" value="15.628074914574709" />
+      <entry key="M15" value="19.847197486361765" />
+      <entry key="M30" value="30.86306713108961" />
+      <entry key="H1" value="43.65460698965458" />
+      <entry key="H2" value="53.84574353774419" />
+      <entry key="H4" value="60.411078626793774" />
+      <entry key="D1" value="166.70730829794192" />
+      <entry key="W1" value="423.02715551283615" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.3175120532654843E-86" />
-      <entry key="S2" value="3.398027417397322E-22" />
-      <entry key="S5" value="2.8339496558916043E-9" />
-      <entry key="S10" value="6.668383549450881E-5" />
-      <entry key="S30" value="0.062460636693262274" />
-      <entry key="S60" value="0.37941686801592367" />
-      <entry key="M2" value="1.1470068856687263" />
-      <entry key="M5" value="2.8100384401618284" />
-      <entry key="M10" value="4.032827238246209" />
-      <entry key="M15" value="4.585167657751947" />
-      <entry key="M30" value="5.23438019976435" />
-      <entry key="H1" value="5.601262144783675" />
-      <entry key="H2" value="5.796468999051733" />
-      <entry key="H4" value="5.917955817296449" />
-      <entry key="D1" value="29.66597921848872" />
-      <entry key="W1" value="87.35792722309841" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000698442741882" />
+      <entry key="S5" value="1.0276434466765139" />
+      <entry key="S10" value="1.2254040815571767" />
+      <entry key="S30" value="1.9598371320428813" />
+      <entry key="S60" value="2.4646993243915793" />
+      <entry key="M2" value="3.0691961067375084" />
+      <entry key="M5" value="3.9171694811896276" />
+      <entry key="M10" value="4.50810645670009" />
+      <entry key="M15" value="5.065575742213942" />
+      <entry key="M30" value="6.754898163812461" />
+      <entry key="H1" value="8.858763530407803" />
+      <entry key="H2" value="10.578003920542793" />
+      <entry key="H4" value="11.702615309333357" />
+      <entry key="D1" value="35.80737971966944" />
+      <entry key="W1" value="94.00826277171143" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7482145559246027" />
-      <entry key="MS500" value="1.5540798974096328" />
-      <entry key="S2" value="2.472549555556465" />
-      <entry key="S5" value="2.9432599418975713" />
-      <entry key="S10" value="3.3028905952045506" />
-      <entry key="S30" value="4.110593821220796" />
-      <entry key="S60" value="6.614124432879308" />
-      <entry key="M2" value="12.14928332753075" />
-      <entry key="M5" value="22.35577985019826" />
-      <entry key="M10" value="29.486002498914228" />
-      <entry key="M15" value="32.70170474681619" />
-      <entry key="M30" value="36.49572886700582" />
-      <entry key="H1" value="38.649620276132744" />
-      <entry key="H2" value="39.79898231295317" />
-      <entry key="H4" value="40.49990092156651" />
-      <entry key="D1" value="167.4370079435942" />
-      <entry key="W1" value="478.9644640456129" />
+      <entry key="MS100" value="1.0772498174619748E-9" />
+      <entry key="MS500" value="0.01608656380365621" />
+      <entry key="S2" value="0.3561639168562893" />
+      <entry key="S5" value="0.6814543581437913" />
+      <entry key="S10" value="1.0089527184253144" />
+      <entry key="S30" value="2.2320499249202355" />
+      <entry key="S60" value="4.054382861139691" />
+      <entry key="M2" value="7.433071858503506" />
+      <entry key="M5" value="14.276344614492487" />
+      <entry key="M10" value="20.086779331971133" />
+      <entry key="M15" value="24.875628751738645" />
+      <entry key="M30" value="37.59425903968805" />
+      <entry key="H1" value="52.49859015627598" />
+      <entry key="H2" value="64.41519397057182" />
+      <entry key="H4" value="72.10904206785082" />
+      <entry key="D1" value="202.51286201866827" />
+      <entry key="W1" value="517.0347991169722" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -126,6 +127,7 @@
     "Application.Aula06EstruturasdeRepeticao03.executor": "Run",
     "Application.Aula06EstruturasdeRepeticao04.executor": "Run",
     "Application.Aula07Arrays02.executor": "Run",
+    "Application.Aula08ArraysMultidimensionais02.executor": "Run",
     "Application.OlaDevDojo.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
@@ -154,7 +156,7 @@
       <recent name="C:\Users\eluis\Downloads\maratona-java\.idea" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Aula07Arrays02">
+  <component name="RunManager">
     <configuration name="Aula06EstruturasdeRepeticao03" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="academy.devdojo.maratonajava.introducao.Aula06EstruturasdeRepeticao03" />
       <module name="maratona-java" />
@@ -240,6 +242,7 @@
     <MESSAGE value="Até o video 32" />
     <MESSAGE value="Até o video 33" />
     <MESSAGE value="Até o video 36" />
-    <option name="LAST_COMMIT_MESSAGE" value="Até o video 36" />
+    <MESSAGE value="Até o video 37" />
+    <option name="LAST_COMMIT_MESSAGE" value="Até o video 37" />
   </component>
 </project>
