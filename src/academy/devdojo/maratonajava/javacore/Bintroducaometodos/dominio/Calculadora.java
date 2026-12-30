@@ -12,4 +12,8 @@ public class Calculadora{
     public void subtraiDoisNumero(){
         System.out.println(21 - 2);
     }
+
+    public void multiplicaDoisNumero(int num1, float num2){
+        System.out.println(num1 * num2);
+    }
 }
