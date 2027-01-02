@@ -50,4 +50,24 @@ public class Calculadora{
         System.out.println("num1 = " + numero1);
         System.out.println("num2 = " + numero2);
     }
+
+    public void somaArray(int[] numeros){
+        int soma = 0;
+        for(int num : numeros){
+            soma += num;
+        }
+
+        System.out.println(soma);
+    }
+
+    public void somaVarArgs(int... numeros){
+        // se tiver o VarArgs(...) não pode ter nenhum tipo de atributo a depois dele
+        // porém ele pode ter outro atibuto antes, o importante é ele ser o ultimo
+        int soma = 0;
+        for(int num : numeros){
+            soma += num;
+        }
+
+        System.out.println(soma);
+    }
 }
